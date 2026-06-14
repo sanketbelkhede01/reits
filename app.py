@@ -877,7 +877,7 @@ def render_page(path: str) -> str:
     )
     overview_section = f"""
       <section id="overview" class="hero">
-        <div><p class="eyebrow">India listed REITs</p><h2>All core REIT metrics in one Python workspace.</h2><p class="note">{escape(data_status)}. {escape(data_detail)}</p></div>
+        <div><p class="eyebrow">India listed REITs</p><h2>All REIT insights in one place.</h2><p class="note">{escape(data_status)}. {escape(data_detail)}</p></div>
         <form class="actions" method="get" action="/screener">
           <input type="hidden" name="compare" value="{escape(state['compare'])}"><input type="hidden" name="watch" value="{escape(state['watch'])}"><input type="hidden" name="selected" value="{escape(selected.id)}">{filter_hidden}
           <label class="field">Search REIT data<input name="q" value="{escape(state['q'])}" placeholder="Try NXST, Brookfield, Bengaluru, IBM"></label>
